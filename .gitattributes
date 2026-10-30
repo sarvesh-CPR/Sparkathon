@@ -1,1 +1,5 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Store JPG images using Git LFS
 *.jpg filter=lfs diff=lfs merge=lfs -text
