@@ -1,0 +1,1525 @@
+{
+  "row_count": 52,
+  "column_count": 29,
+  "columns": [
+    "iso3",
+    "country",
+    "LC",
+    "EXC",
+    "AEZ",
+    "Crop",
+    "climate_data_source",
+    "ssp",
+    "time_period",
+    "water_input",
+    "geographic_level",
+    "EXTENTS",
+    "SUIT_VS",
+    "SUIT_S",
+    "SUIT_MS",
+    "SUIT_mS_",
+    "SUIT_vmS_",
+    "SUIT_NS",
+    "PROD_VS",
+    "PROD_S",
+    "PROD_MS",
+    "PROD_mS_",
+    "PROD_vmS_",
+    "Ymax",
+    "Y_VS",
+    "Y_S",
+    "Y_MS",
+    "Y_mS_",
+    "Y_vmS_"
+  ],
+  "unique_crop_count": 52,
+  "crop_names": [
+    "Alfalfa",
+    "Banana",
+    "Barley",
+    "Biomass sorghum",
+    "Buckwheat",
+    "Cabbage",
+    "Carrot",
+    "Cassava",
+    "Chickpea",
+    "Citrus",
+    "Cocoa",
+    "Coconut",
+    "Coffee",
+    "Cotton",
+    "Cowpea",
+    "Dry pea",
+    "Dryland rice",
+    "Flax",
+    "Foxtail millet",
+    "Gram",
+    "Groundnut",
+    "Jatropha",
+    "Maize",
+    "Miscanthus",
+    "Napier grass",
+    "Oat",
+    "Oil palm",
+    "Olive",
+    "Onion",
+    "Pearl millet",
+    "Phaseolus bean",
+    "Pigeonpea",
+    "Rapeseed",
+    "Reed canary grass",
+    "Rubber",
+    "Rye",
+    "Silage maize",
+    "Sorghum",
+    "Soybean",
+    "Sugar beet",
+    "Sugar cane",
+    "Sunflower",
+    "Sweet potato",
+    "Switchgrass",
+    "Taro",
+    "Tea",
+    "Tobacco",
+    "Tomato",
+    "Wetland rice",
+    "Wheat",
+    "White potato",
+    "Yam"
+  ],
+  "duplicate_crop_names": {},
+  "exact_duplicate_extra_rows": 0,
+  "metadata_dimension_values": {
+    "iso3": [
+      "IND"
+    ],
+    "country": [
+      "India"
+    ],
+    "LC": [
+      "Cropland"
+    ],
+    "EXC": [
+      "Total land"
+    ],
+    "AEZ": [
+      "Total land"
+    ],
+    "climate_data_source": [
+      "AgERA5"
+    ],
+    "ssp": [
+      "Historical"
+    ],
+    "time_period": [
+      "2001-2020"
+    ],
+    "water_input": [
+      "Rain fed and high input level of management"
+    ],
+    "geographic_level": [
+      "Country"
+    ]
+  },
+  "numeric_fields_checked": [
+    "EXTENTS",
+    "SUIT_VS",
+    "SUIT_S",
+    "SUIT_MS",
+    "SUIT_mS_",
+    "SUIT_vmS_",
+    "SUIT_NS",
+    "PROD_VS",
+    "PROD_S",
+    "PROD_MS",
+    "PROD_mS_",
+    "PROD_vmS_",
+    "Ymax",
+    "Y_VS",
+    "Y_S",
+    "Y_MS",
+    "Y_mS_",
+    "Y_vmS_"
+  ],
+  "numeric_missing_by_field": {
+    "EXTENTS": 0,
+    "SUIT_VS": 0,
+    "SUIT_S": 0,
+    "SUIT_MS": 0,
+    "SUIT_mS_": 0,
+    "SUIT_vmS_": 0,
+    "SUIT_NS": 0,
+    "PROD_VS": 0,
+    "PROD_S": 0,
+    "PROD_MS": 0,
+    "PROD_mS_": 0,
+    "PROD_vmS_": 0,
+    "Ymax": 0,
+    "Y_VS": 0,
+    "Y_S": 0,
+    "Y_MS": 0,
+    "Y_mS_": 0,
+    "Y_vmS_": 0
+  },
+  "nonnumeric_or_nonfinite_cells": [],
+  "negative_numeric_cells": [],
+  "numeric_minima": {
+    "EXTENTS": 1676220.0,
+    "SUIT_VS": 0.0,
+    "SUIT_S": 0.0,
+    "SUIT_MS": 0.0,
+    "SUIT_mS_": 9.7,
+    "SUIT_vmS_": 1.7,
+    "SUIT_NS": 76264.8,
+    "PROD_VS": 0.0,
+    "PROD_S": 0.0,
+    "PROD_MS": 0.0,
+    "PROD_mS_": 0.3,
+    "PROD_vmS_": 0.0,
+    "Ymax": 650.0,
+    "Y_VS": 0.0,
+    "Y_S": 0.0,
+    "Y_MS": 0.0,
+    "Y_mS_": 226.0,
+    "Y_vmS_": 70.0
+  },
+  "numeric_maxima": {
+    "EXTENTS": 1676220.0,
+    "SUIT_VS": 1036420.0,
+    "SUIT_S": 734003.0,
+    "SUIT_MS": 501995.0,
+    "SUIT_mS_": 531803.0,
+    "SUIT_vmS_": 211056.0,
+    "SUIT_NS": 1675040.0,
+    "PROD_VS": 1243590.0,
+    "PROD_S": 579100.0,
+    "PROD_MS": 356907.0,
+    "PROD_mS_": 145084.0,
+    "PROD_vmS_": 20289.2,
+    "Ymax": 34401.0,
+    "Y_VS": 28693.0,
+    "Y_S": 21746.0,
+    "Y_MS": 15655.0,
+    "Y_mS_": 9423.0,
+    "Y_vmS_": 3696.0
+  },
+  "suitability_area_partition": {
+    "fields": [
+      "SUIT_VS",
+      "SUIT_S",
+      "SUIT_MS",
+      "SUIT_mS_",
+      "SUIT_vmS_",
+      "SUIT_NS"
+    ],
+    "extent_field": "EXTENTS",
+    "audit_tolerance": "max(1 km2, 0.01% of EXTENTS)",
+    "rows_checked": 52,
+    "rows_within_tolerance": 52,
+    "rows_outside_tolerance": [],
+    "maximum_absolute_relative_difference": 2.9829020057033086e-06,
+    "row_checks": [
+      {
+        "crop": "Phaseolus bean",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676220.2,
+        "difference_km2": 0.19999999995343387,
+        "relative_difference": 1.193160802003519e-07,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Napier grass",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676220.3,
+        "difference_km2": 0.30000000004656613,
+        "relative_difference": 1.7897412036997895e-07,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Coffee",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676219.1,
+        "difference_km2": -0.8999999999068677,
+        "relative_difference": -5.369223609710347e-07,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Rubber",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676222.4,
+        "difference_km2": 2.3999999999068677,
+        "relative_difference": 1.4317929626820272e-06,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Maize",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676220.2,
+        "difference_km2": 0.19999999995343387,
+        "relative_difference": 1.193160802003519e-07,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Cabbage",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676222.9,
+        "difference_km2": 2.8999999999068677,
+        "relative_difference": 1.7300831632523582e-06,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Tobacco",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676219.9,
+        "difference_km2": -0.10000000009313226,
+        "relative_difference": -5.965804016962705e-08,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Barley",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676219.8,
+        "difference_km2": -0.19999999995343387,
+        "relative_difference": -1.193160802003519e-07,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Switchgrass",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676219.4,
+        "difference_km2": -0.6000000000931323,
+        "relative_difference": -3.579482407399579e-07,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Dry pea",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676222.2,
+        "difference_km2": 2.199999999953434,
+        "relative_difference": 1.3124768824816754e-06,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Cassava",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676219.0,
+        "difference_km2": -1.0,
+        "relative_difference": -5.965804011406618e-07,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Pigeonpea",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676215.3,
+        "difference_km2": -4.699999999953434,
+        "relative_difference": -2.8039278853333297e-06,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Jatropha",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676220.2,
+        "difference_km2": 0.19999999995343387,
+        "relative_difference": 1.193160802003519e-07,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Miscanthus",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676223.1,
+        "difference_km2": 3.1000000000931323,
+        "relative_difference": 1.8493992435916122e-06,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Foxtail millet",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676216.2,
+        "difference_km2": -3.800000000046566,
+        "relative_difference": -2.267005524362295e-06,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Coconut",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676215.4,
+        "difference_km2": -4.600000000093132,
+        "relative_difference": -2.744269845302605e-06,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Banana",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676224.4,
+        "difference_km2": 4.399999999906868,
+        "relative_difference": 2.6249537649633507e-06,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Carrot",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676220.0,
+        "difference_km2": 0.0,
+        "relative_difference": 0.0,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Cocoa",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676215.4,
+        "difference_km2": -4.600000000093132,
+        "relative_difference": -2.744269845302605e-06,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "White potato",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676215.7,
+        "difference_km2": -4.300000000046566,
+        "relative_difference": -2.565295724932626e-06,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Rapeseed",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676219.4,
+        "difference_km2": -0.6000000000931323,
+        "relative_difference": -3.579482407399579e-07,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Wheat",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676220.0,
+        "difference_km2": 0.0,
+        "relative_difference": 0.0,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Dryland rice",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676220.0,
+        "difference_km2": 0.0,
+        "relative_difference": 0.0,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Wetland rice",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676220.4,
+        "difference_km2": 0.39999999990686774,
+        "relative_difference": 2.386321604007038e-07,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Biomass sorghum",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676219.4,
+        "difference_km2": -0.6000000000931323,
+        "relative_difference": -3.579482407399579e-07,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Oil palm",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676225.0,
+        "difference_km2": 5.0,
+        "relative_difference": 2.9829020057033086e-06,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Cowpea",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676219.4,
+        "difference_km2": -0.6000000000931323,
+        "relative_difference": -3.579482407399579e-07,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Soybean",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676219.7,
+        "difference_km2": -0.30000000004656613,
+        "relative_difference": -1.7897412036997895e-07,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Sugar beet",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676221.0,
+        "difference_km2": 1.0,
+        "relative_difference": 5.965804011406618e-07,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Citrus",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676220.0,
+        "difference_km2": 0.0,
+        "relative_difference": 0.0,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Pearl millet",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676219.6,
+        "difference_km2": -0.39999999990686774,
+        "relative_difference": -2.386321604007038e-07,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Tea",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676218.7,
+        "difference_km2": -1.3000000000465661,
+        "relative_difference": -7.755545215106407e-07,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Groundnut",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676219.6,
+        "difference_km2": -0.39999999990686774,
+        "relative_difference": -2.386321604007038e-07,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Taro",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676220.9,
+        "difference_km2": 0.8999999999068677,
+        "relative_difference": 5.369223609710347e-07,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Onion",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676219.0,
+        "difference_km2": -1.0,
+        "relative_difference": -5.965804011406618e-07,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Oat",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676220.8,
+        "difference_km2": 0.8000000000465661,
+        "relative_difference": 4.772643209403098e-07,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Tomato",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676220.5,
+        "difference_km2": 0.5,
+        "relative_difference": 2.982902005703309e-07,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Alfalfa",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676217.1,
+        "difference_km2": -2.8999999999068677,
+        "relative_difference": -1.7300831632523582e-06,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Sweet potato",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676219.4,
+        "difference_km2": -0.6000000000931323,
+        "relative_difference": -3.579482407399579e-07,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Sorghum",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676219.8,
+        "difference_km2": -0.19999999995343387,
+        "relative_difference": -1.193160802003519e-07,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Sugar cane",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676221.4,
+        "difference_km2": 1.3999999999068677,
+        "relative_difference": 8.352125615413655e-07,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Olive",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676217.3,
+        "difference_km2": -2.699999999953434,
+        "relative_difference": -1.6107670830520062e-06,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Gram",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676220.2,
+        "difference_km2": 0.19999999995343387,
+        "relative_difference": 1.193160802003519e-07,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Chickpea",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676220.5,
+        "difference_km2": 0.5,
+        "relative_difference": 2.982902005703309e-07,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Buckwheat",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676220.0,
+        "difference_km2": 0.0,
+        "relative_difference": 0.0,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Rye",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676221.0,
+        "difference_km2": 1.0,
+        "relative_difference": 5.965804011406618e-07,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Silage maize",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676219.7,
+        "difference_km2": -0.30000000004656613,
+        "relative_difference": -1.7897412036997895e-07,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Sunflower",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676221.0,
+        "difference_km2": 1.0,
+        "relative_difference": 5.965804011406618e-07,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Flax",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676215.9,
+        "difference_km2": -4.100000000093132,
+        "relative_difference": -2.4459796447322738e-06,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Yam",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676219.9,
+        "difference_km2": -0.10000000009313226,
+        "relative_difference": -5.965804016962705e-08,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Reed canary grass",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676222.6,
+        "difference_km2": 2.6000000000931323,
+        "relative_difference": 1.5511090430212814e-06,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      },
+      {
+        "crop": "Cotton",
+        "extent_km2": 1676220.0,
+        "suitability_area_sum_km2": 1676219.3,
+        "difference_km2": -0.6999999999534339,
+        "relative_difference": -4.1760628077068277e-07,
+        "tolerance_km2": 167.622,
+        "within_audit_tolerance": true
+      }
+    ],
+    "interpretation": "Audit-only partition check using the documented area-class fields; 0.01% is an explicit validation tolerance, not a GAEZ-published rounding rule."
+  },
+  "selection_mismatches": {},
+  "gaez_export": {
+    "row_count": 52,
+    "column_count": 29,
+    "columns": [
+      "iso3",
+      "country",
+      "LC",
+      "EXC",
+      "AEZ",
+      "Crop",
+      "climate_data_source",
+      "ssp",
+      "time_period",
+      "water_input",
+      "geographic_level",
+      "EXTENTS",
+      "SUIT_VS",
+      "SUIT_S",
+      "SUIT_MS",
+      "SUIT_mS_",
+      "SUIT_vmS_",
+      "SUIT_NS",
+      "PROD_VS",
+      "PROD_S",
+      "PROD_MS",
+      "PROD_mS_",
+      "PROD_vmS_",
+      "Ymax",
+      "Y_VS",
+      "Y_S",
+      "Y_MS",
+      "Y_mS_",
+      "Y_vmS_"
+    ],
+    "unique_crop_count": 52,
+    "crop_names": [
+      "Alfalfa",
+      "Banana",
+      "Barley",
+      "Biomass sorghum",
+      "Buckwheat",
+      "Cabbage",
+      "Carrot",
+      "Cassava",
+      "Chickpea",
+      "Citrus",
+      "Cocoa",
+      "Coconut",
+      "Coffee",
+      "Cotton",
+      "Cowpea",
+      "Dry pea",
+      "Dryland rice",
+      "Flax",
+      "Foxtail millet",
+      "Gram",
+      "Groundnut",
+      "Jatropha",
+      "Maize",
+      "Miscanthus",
+      "Napier grass",
+      "Oat",
+      "Oil palm",
+      "Olive",
+      "Onion",
+      "Pearl millet",
+      "Phaseolus bean",
+      "Pigeonpea",
+      "Rapeseed",
+      "Reed canary grass",
+      "Rubber",
+      "Rye",
+      "Silage maize",
+      "Sorghum",
+      "Soybean",
+      "Sugar beet",
+      "Sugar cane",
+      "Sunflower",
+      "Sweet potato",
+      "Switchgrass",
+      "Taro",
+      "Tea",
+      "Tobacco",
+      "Tomato",
+      "Wetland rice",
+      "Wheat",
+      "White potato",
+      "Yam"
+    ],
+    "duplicate_crop_names": {},
+    "exact_duplicate_extra_rows": 0,
+    "metadata_dimension_values": {
+      "iso3": [
+        "IND"
+      ],
+      "country": [
+        "India"
+      ],
+      "LC": [
+        "Cropland"
+      ],
+      "EXC": [
+        "Total land"
+      ],
+      "AEZ": [
+        "Total land"
+      ],
+      "climate_data_source": [
+        "AgERA5"
+      ],
+      "ssp": [
+        "Historical"
+      ],
+      "time_period": [
+        "2001-2020"
+      ],
+      "water_input": [
+        "Rain fed and high input level of management"
+      ],
+      "geographic_level": [
+        "Country"
+      ]
+    },
+    "numeric_fields_checked": [
+      "EXTENTS",
+      "SUIT_VS",
+      "SUIT_S",
+      "SUIT_MS",
+      "SUIT_mS_",
+      "SUIT_vmS_",
+      "SUIT_NS",
+      "PROD_VS",
+      "PROD_S",
+      "PROD_MS",
+      "PROD_mS_",
+      "PROD_vmS_",
+      "Ymax",
+      "Y_VS",
+      "Y_S",
+      "Y_MS",
+      "Y_mS_",
+      "Y_vmS_"
+    ],
+    "numeric_missing_by_field": {
+      "EXTENTS": 0,
+      "SUIT_VS": 0,
+      "SUIT_S": 0,
+      "SUIT_MS": 0,
+      "SUIT_mS_": 0,
+      "SUIT_vmS_": 0,
+      "SUIT_NS": 0,
+      "PROD_VS": 0,
+      "PROD_S": 0,
+      "PROD_MS": 0,
+      "PROD_mS_": 0,
+      "PROD_vmS_": 0,
+      "Ymax": 0,
+      "Y_VS": 0,
+      "Y_S": 0,
+      "Y_MS": 0,
+      "Y_mS_": 0,
+      "Y_vmS_": 0
+    },
+    "nonnumeric_or_nonfinite_cells": [],
+    "negative_numeric_cells": [],
+    "numeric_minima": {
+      "EXTENTS": 1676220.0,
+      "SUIT_VS": 0.0,
+      "SUIT_S": 0.0,
+      "SUIT_MS": 0.0,
+      "SUIT_mS_": 9.7,
+      "SUIT_vmS_": 1.7,
+      "SUIT_NS": 76264.8,
+      "PROD_VS": 0.0,
+      "PROD_S": 0.0,
+      "PROD_MS": 0.0,
+      "PROD_mS_": 0.3,
+      "PROD_vmS_": 0.0,
+      "Ymax": 650.0,
+      "Y_VS": 0.0,
+      "Y_S": 0.0,
+      "Y_MS": 0.0,
+      "Y_mS_": 226.0,
+      "Y_vmS_": 70.0
+    },
+    "numeric_maxima": {
+      "EXTENTS": 1676220.0,
+      "SUIT_VS": 1036420.0,
+      "SUIT_S": 734003.0,
+      "SUIT_MS": 501995.0,
+      "SUIT_mS_": 531803.0,
+      "SUIT_vmS_": 211056.0,
+      "SUIT_NS": 1675040.0,
+      "PROD_VS": 1243590.0,
+      "PROD_S": 579100.0,
+      "PROD_MS": 356907.0,
+      "PROD_mS_": 145084.0,
+      "PROD_vmS_": 20289.2,
+      "Ymax": 34401.0,
+      "Y_VS": 28693.0,
+      "Y_S": 21746.0,
+      "Y_MS": 15655.0,
+      "Y_mS_": 9423.0,
+      "Y_vmS_": 3696.0
+    },
+    "suitability_area_partition": {
+      "fields": [
+        "SUIT_VS",
+        "SUIT_S",
+        "SUIT_MS",
+        "SUIT_mS_",
+        "SUIT_vmS_",
+        "SUIT_NS"
+      ],
+      "extent_field": "EXTENTS",
+      "audit_tolerance": "max(1 km2, 0.01% of EXTENTS)",
+      "rows_checked": 52,
+      "rows_within_tolerance": 52,
+      "rows_outside_tolerance": [],
+      "maximum_absolute_relative_difference": 2.9829020057033086e-06,
+      "row_checks": [
+        {
+          "crop": "Phaseolus bean",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676220.2,
+          "difference_km2": 0.19999999995343387,
+          "relative_difference": 1.193160802003519e-07,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Napier grass",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676220.3,
+          "difference_km2": 0.30000000004656613,
+          "relative_difference": 1.7897412036997895e-07,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Coffee",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676219.1,
+          "difference_km2": -0.8999999999068677,
+          "relative_difference": -5.369223609710347e-07,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Rubber",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676222.4,
+          "difference_km2": 2.3999999999068677,
+          "relative_difference": 1.4317929626820272e-06,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Maize",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676220.2,
+          "difference_km2": 0.19999999995343387,
+          "relative_difference": 1.193160802003519e-07,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Cabbage",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676222.9,
+          "difference_km2": 2.8999999999068677,
+          "relative_difference": 1.7300831632523582e-06,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Tobacco",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676219.9,
+          "difference_km2": -0.10000000009313226,
+          "relative_difference": -5.965804016962705e-08,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Barley",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676219.8,
+          "difference_km2": -0.19999999995343387,
+          "relative_difference": -1.193160802003519e-07,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Switchgrass",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676219.4,
+          "difference_km2": -0.6000000000931323,
+          "relative_difference": -3.579482407399579e-07,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Dry pea",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676222.2,
+          "difference_km2": 2.199999999953434,
+          "relative_difference": 1.3124768824816754e-06,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Cassava",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676219.0,
+          "difference_km2": -1.0,
+          "relative_difference": -5.965804011406618e-07,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Pigeonpea",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676215.3,
+          "difference_km2": -4.699999999953434,
+          "relative_difference": -2.8039278853333297e-06,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Jatropha",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676220.2,
+          "difference_km2": 0.19999999995343387,
+          "relative_difference": 1.193160802003519e-07,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Miscanthus",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676223.1,
+          "difference_km2": 3.1000000000931323,
+          "relative_difference": 1.8493992435916122e-06,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Foxtail millet",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676216.2,
+          "difference_km2": -3.800000000046566,
+          "relative_difference": -2.267005524362295e-06,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Coconut",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676215.4,
+          "difference_km2": -4.600000000093132,
+          "relative_difference": -2.744269845302605e-06,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Banana",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676224.4,
+          "difference_km2": 4.399999999906868,
+          "relative_difference": 2.6249537649633507e-06,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Carrot",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676220.0,
+          "difference_km2": 0.0,
+          "relative_difference": 0.0,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Cocoa",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676215.4,
+          "difference_km2": -4.600000000093132,
+          "relative_difference": -2.744269845302605e-06,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "White potato",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676215.7,
+          "difference_km2": -4.300000000046566,
+          "relative_difference": -2.565295724932626e-06,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Rapeseed",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676219.4,
+          "difference_km2": -0.6000000000931323,
+          "relative_difference": -3.579482407399579e-07,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Wheat",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676220.0,
+          "difference_km2": 0.0,
+          "relative_difference": 0.0,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Dryland rice",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676220.0,
+          "difference_km2": 0.0,
+          "relative_difference": 0.0,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Wetland rice",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676220.4,
+          "difference_km2": 0.39999999990686774,
+          "relative_difference": 2.386321604007038e-07,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Biomass sorghum",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676219.4,
+          "difference_km2": -0.6000000000931323,
+          "relative_difference": -3.579482407399579e-07,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Oil palm",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676225.0,
+          "difference_km2": 5.0,
+          "relative_difference": 2.9829020057033086e-06,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Cowpea",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676219.4,
+          "difference_km2": -0.6000000000931323,
+          "relative_difference": -3.579482407399579e-07,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Soybean",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676219.7,
+          "difference_km2": -0.30000000004656613,
+          "relative_difference": -1.7897412036997895e-07,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Sugar beet",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676221.0,
+          "difference_km2": 1.0,
+          "relative_difference": 5.965804011406618e-07,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Citrus",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676220.0,
+          "difference_km2": 0.0,
+          "relative_difference": 0.0,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Pearl millet",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676219.6,
+          "difference_km2": -0.39999999990686774,
+          "relative_difference": -2.386321604007038e-07,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Tea",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676218.7,
+          "difference_km2": -1.3000000000465661,
+          "relative_difference": -7.755545215106407e-07,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Groundnut",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676219.6,
+          "difference_km2": -0.39999999990686774,
+          "relative_difference": -2.386321604007038e-07,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Taro",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676220.9,
+          "difference_km2": 0.8999999999068677,
+          "relative_difference": 5.369223609710347e-07,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Onion",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676219.0,
+          "difference_km2": -1.0,
+          "relative_difference": -5.965804011406618e-07,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Oat",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676220.8,
+          "difference_km2": 0.8000000000465661,
+          "relative_difference": 4.772643209403098e-07,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Tomato",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676220.5,
+          "difference_km2": 0.5,
+          "relative_difference": 2.982902005703309e-07,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Alfalfa",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676217.1,
+          "difference_km2": -2.8999999999068677,
+          "relative_difference": -1.7300831632523582e-06,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Sweet potato",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676219.4,
+          "difference_km2": -0.6000000000931323,
+          "relative_difference": -3.579482407399579e-07,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Sorghum",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676219.8,
+          "difference_km2": -0.19999999995343387,
+          "relative_difference": -1.193160802003519e-07,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Sugar cane",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676221.4,
+          "difference_km2": 1.3999999999068677,
+          "relative_difference": 8.352125615413655e-07,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Olive",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676217.3,
+          "difference_km2": -2.699999999953434,
+          "relative_difference": -1.6107670830520062e-06,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Gram",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676220.2,
+          "difference_km2": 0.19999999995343387,
+          "relative_difference": 1.193160802003519e-07,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Chickpea",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676220.5,
+          "difference_km2": 0.5,
+          "relative_difference": 2.982902005703309e-07,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Buckwheat",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676220.0,
+          "difference_km2": 0.0,
+          "relative_difference": 0.0,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Rye",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676221.0,
+          "difference_km2": 1.0,
+          "relative_difference": 5.965804011406618e-07,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Silage maize",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676219.7,
+          "difference_km2": -0.30000000004656613,
+          "relative_difference": -1.7897412036997895e-07,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Sunflower",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676221.0,
+          "difference_km2": 1.0,
+          "relative_difference": 5.965804011406618e-07,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Flax",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676215.9,
+          "difference_km2": -4.100000000093132,
+          "relative_difference": -2.4459796447322738e-06,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Yam",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676219.9,
+          "difference_km2": -0.10000000009313226,
+          "relative_difference": -5.965804016962705e-08,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Reed canary grass",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676222.6,
+          "difference_km2": 2.6000000000931323,
+          "relative_difference": 1.5511090430212814e-06,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        },
+        {
+          "crop": "Cotton",
+          "extent_km2": 1676220.0,
+          "suitability_area_sum_km2": 1676219.3,
+          "difference_km2": -0.6999999999534339,
+          "relative_difference": -4.1760628077068277e-07,
+          "tolerance_km2": 167.622,
+          "within_audit_tolerance": true
+        }
+      ],
+      "interpretation": "Audit-only partition check using the documented area-class fields; 0.01% is an explicit validation tolerance, not a GAEZ-published rounding rule."
+    },
+    "selection_mismatches": {},
+    "source_path": "C:\\Users\\Sarvesh Singh\\Downloads\\morpheus\\morpheus\\crop_project1\\crop_project\\data\\raw\\gaez\\gaez_crop_summary_india_historical.csv",
+    "sha256": "baeaab39af9c46bd1a24e17de745e2b59a3348ed35078fafd26499f98ac8ed03",
+    "source_document_path": "C:\\Users\\Sarvesh Singh\\Downloads\\morpheus\\morpheus\\crop_project1\\crop_project\\data\\raw\\gaez\\gaezv5_cropsummarydata_readme.xlsx",
+    "source_organization": "FAO Agro-Ecological Zoning (FAO with IIASA collaboration)",
+    "source_url": "https://data.fao.org/catalog/dataset/crop-summary-gaez",
+    "documentation_url": "https://github.com/un-fao/gaezv5/wiki",
+    "license": "CC BY 4.0 (FAO catalog metadata for the GAEZ v5 Crop Summary Data resource)",
+    "attribution": "FAO and IIASA, GAEZ v5 Crop Summary Data, https://data.fao.org/catalog/dataset/crop-summary-gaez, CC BY 4.0",
+    "retrieval_date": "unknown; file modification timestamp is recorded separately and is not treated as retrieval date",
+    "file_modified_time_local": "2026-10-29T01:37:29+05:30",
+    "query_selection_verified_from_rows": {
+      "iso3": [
+        "IND"
+      ],
+      "country": [
+        "India"
+      ],
+      "LC": [
+        "Cropland"
+      ],
+      "EXC": [
+        "Total land"
+      ],
+      "AEZ": [
+        "Total land"
+      ],
+      "climate_data_source": [
+        "AgERA5"
+      ],
+      "ssp": [
+        "Historical"
+      ],
+      "time_period": [
+        "2001-2020"
+      ],
+      "water_input": [
+        "Rain fed and high input level of management"
+      ],
+      "geographic_level": [
+        "Country"
+      ]
+    },
+    "expected_selection_mismatches": {},
+    "units_and_definitions": {
+      "EXTENTS": {
+        "unit": "km2",
+        "definition": "Total land in LC/EXC/AEZ class"
+      },
+      "SUIT_VS": {
+        "unit": "km2",
+        "definition": "Area in GAEZ suitability class very suitable"
+      },
+      "SUIT_S": {
+        "unit": "km2",
+        "definition": "Area in GAEZ suitability class suitable"
+      },
+      "SUIT_MS": {
+        "unit": "km2",
+        "definition": "Area in GAEZ suitability class moderately suitable"
+      },
+      "SUIT_mS_": {
+        "unit": "km2",
+        "definition": "Area in GAEZ suitability class marginally suitable"
+      },
+      "SUIT_vmS_": {
+        "unit": "km2",
+        "definition": "Area in GAEZ suitability class very marginally suitable"
+      },
+      "SUIT_NS": {
+        "unit": "km2",
+        "definition": "Area in GAEZ suitability class not suitable"
+      },
+      "PROD_VS": {
+        "unit": "1000 tons",
+        "definition": "Potential production from very suitable land"
+      },
+      "PROD_S": {
+        "unit": "1000 tons",
+        "definition": "Potential production from suitable land"
+      },
+      "PROD_MS": {
+        "unit": "1000 tons",
+        "definition": "Potential production from moderately suitable land"
+      },
+      "PROD_mS_": {
+        "unit": "1000 tons",
+        "definition": "Potential production from marginally suitable land"
+      },
+      "PROD_vmS_": {
+        "unit": "1000 tons",
+        "definition": "Potential production from very marginally suitable land"
+      },
+      "Ymax": {
+        "unit": "kg.ha-1",
+        "definition": "Average/maximum yield for highest occurring average class"
+      },
+      "Y_VS": {
+        "unit": "kg.ha-1",
+        "definition": "Average/maximum yield for very suitable"
+      },
+      "Y_S": {
+        "unit": "kg.ha-1",
+        "definition": "Average/maximum yield for suitable"
+      },
+      "Y_MS": {
+        "unit": "kg.ha-1",
+        "definition": "Average/maximum yield for moderately suitable"
+      },
+      "Y_mS_": {
+        "unit": "kg.ha-1",
+        "definition": "Average/maximum yield for marginally suitable"
+      },
+      "Y_vmS_": {
+        "unit": "kg.ha-1",
+        "definition": "Average/maximum yield for very marginally suitable"
+      }
+    },
+    "production_weight_note": "Readme: dry weight unless otherwise indicated; some crop outputs may refer to oil or sugar.",
+    "crosswalk_status_counts": {
+      "requires_review": 9,
+      "verified_alias": 31,
+      "ambiguous": 8,
+      "unmatched": 4
+    },
+    "exact_random_forest_target_label_matches": 6,
+    "exact_horticulture_source_label_matches": 2,
+    "ecocrop_source_record_count": 2568,
+    "existing_master_catalog_rows": 2568,
+    "enriched_catalog_rows": 2568,
+    "enriched_catalog_is_ecocrop_only": true,
+    "source_separation_note": "GAEZ context is kept separate from EcoCrop requirement fields and Random Forest training labels. No production or suitability values were converted to farm-level observations or synthetic model training rows.",
+    "known_limitations": [
+      "Country-level GAEZ summary under the recorded climate, land-cover, exclusion, AEZ, water and management settings; not a farm-level observation, field soil test, local forecast, or planting-date-specific recommendation.",
+      "No GAEZ national-level output is a measurement of an individual field.",
+      "Historical 2001-2020 context under this one management/water scenario is not a future forecast or season calendar.",
+      "No local retrieval date or export build ID was supplied with the CSV."
+    ]
+  }
+}

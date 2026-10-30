@@ -1,0 +1,156 @@
+{
+  "catalog_name": "KRISHI master crop catalog (first source-traceable EcoCrop-derived version)",
+  "generated_at_utc": "2026-10-28T20:19:38+00:00",
+  "sources": [
+    {
+      "dataset": "FAO ECOCROP database (as identified by local file names and content)",
+      "source_url": "https://ecocrop.apps.fao.org/ecocrop/srv/en/home",
+      "source_file": "C:\\Users\\Sarvesh Singh\\Downloads\\morpheus\\morpheus\\crop_project1\\crop_project\\data\\raw\\ecocrop\\EcoCrop_DB.csv",
+      "source_file_sha256": "4187e8846336e185c4583165211c5981855e95adfbefd897bd2bd481de48d106",
+      "variable_lookup_file": "C:\\Users\\Sarvesh Singh\\Downloads\\morpheus\\morpheus\\crop_project1\\crop_project\\data\\raw\\ecocrop\\Ecocrop_variable_lookup.csv",
+      "variable_lookup_sha256": "7f09dc66ebb7c24f1e37ae23519249b18ae721941241cbfb0c01135039489487",
+      "source_version": "not recorded in local files",
+      "download_date": "not established; filesystem modification time is not treated as a download date",
+      "license": "not verified in the accompanying local files; confirm before redistribution",
+      "attribution": "FAO ECOCROP database; exact local download provenance is not documented",
+      "records_in_source": 2568,
+      "transformation": "One catalog row per source row; source columns preserved; added search key, source-term parsing, per-group missing/order status, and explicit unknown KRISHI taxonomy category.",
+      "category_policy": "Source CAT is preserved verbatim and tokenized only for reporting; KRISHI crop_category is unknown because the source includes plants beyond cultivated food crops and no harmonized KRISHI taxonomy was supplied.",
+      "unit_policy": "Raw values are retained without unit conversion. The local variable lookup defines names and ranges but not units; the public EcoCrop data sheet labels rainfall as annual but does not establish units for this local copy."
+    }
+  ],
+  "not_merged_sources": [
+    "GAEZ sample is not the full Crop Summary Data resource and is not merged.",
+    "Horticulture production/area statistics are not farm-level environmental requirements and are not merged.",
+    "FAOSTAT trade, production-value and census datasets are not merged into plant identity records.",
+    "GAEZ India historical export is retained in separate GAEZ context and crosswalk outputs; not merged into EcoCrop environmental requirements or Random Forest training data."
+  ],
+  "gaez_india_historical_export": {
+    "dataset": "GAEZ v5 Crop Summary Data (Suitability and Attainable Yield)",
+    "source_organization": "FAO Agro-Ecological Zoning; FAO and IIASA collaboration",
+    "source_url": "https://data.fao.org/catalog/dataset/crop-summary-gaez",
+    "documentation_url": "https://github.com/un-fao/gaezv5/wiki",
+    "version": "GAEZ v5 based on file companion documentation; exact export build unknown",
+    "license": "CC BY 4.0 (FAO catalog metadata for the GAEZ v5 Crop Summary Data resource)",
+    "attribution": "FAO and IIASA, GAEZ v5 Crop Summary Data, https://data.fao.org/catalog/dataset/crop-summary-gaez, CC BY 4.0",
+    "retrieval_date": "not established from local files",
+    "file_modified_time_local": "2026-10-29T01:37:29+05:30",
+    "geographic_scope": "India, country level",
+    "period": "2001-2020",
+    "query_dimensions": {
+      "iso3": [
+        "IND"
+      ],
+      "country": [
+        "India"
+      ],
+      "LC": [
+        "Cropland"
+      ],
+      "EXC": [
+        "Total land"
+      ],
+      "AEZ": [
+        "Total land"
+      ],
+      "climate_data_source": [
+        "AgERA5"
+      ],
+      "ssp": [
+        "Historical"
+      ],
+      "time_period": [
+        "2001-2020"
+      ],
+      "water_input": [
+        "Rain fed and high input level of management"
+      ],
+      "geographic_level": [
+        "Country"
+      ]
+    },
+    "units": {
+      "EXTENTS": {
+        "unit": "km2",
+        "definition": "Total land in LC/EXC/AEZ class"
+      },
+      "SUIT_VS": {
+        "unit": "km2",
+        "definition": "Area in GAEZ suitability class very suitable"
+      },
+      "SUIT_S": {
+        "unit": "km2",
+        "definition": "Area in GAEZ suitability class suitable"
+      },
+      "SUIT_MS": {
+        "unit": "km2",
+        "definition": "Area in GAEZ suitability class moderately suitable"
+      },
+      "SUIT_mS_": {
+        "unit": "km2",
+        "definition": "Area in GAEZ suitability class marginally suitable"
+      },
+      "SUIT_vmS_": {
+        "unit": "km2",
+        "definition": "Area in GAEZ suitability class very marginally suitable"
+      },
+      "SUIT_NS": {
+        "unit": "km2",
+        "definition": "Area in GAEZ suitability class not suitable"
+      },
+      "PROD_VS": {
+        "unit": "1000 tons",
+        "definition": "Potential production from very suitable land"
+      },
+      "PROD_S": {
+        "unit": "1000 tons",
+        "definition": "Potential production from suitable land"
+      },
+      "PROD_MS": {
+        "unit": "1000 tons",
+        "definition": "Potential production from moderately suitable land"
+      },
+      "PROD_mS_": {
+        "unit": "1000 tons",
+        "definition": "Potential production from marginally suitable land"
+      },
+      "PROD_vmS_": {
+        "unit": "1000 tons",
+        "definition": "Potential production from very marginally suitable land"
+      },
+      "Ymax": {
+        "unit": "kg.ha-1",
+        "definition": "Average/maximum yield for highest occurring average class"
+      },
+      "Y_VS": {
+        "unit": "kg.ha-1",
+        "definition": "Average/maximum yield for very suitable"
+      },
+      "Y_S": {
+        "unit": "kg.ha-1",
+        "definition": "Average/maximum yield for suitable"
+      },
+      "Y_MS": {
+        "unit": "kg.ha-1",
+        "definition": "Average/maximum yield for moderately suitable"
+      },
+      "Y_mS_": {
+        "unit": "kg.ha-1",
+        "definition": "Average/maximum yield for marginally suitable"
+      },
+      "Y_vmS_": {
+        "unit": "kg.ha-1",
+        "definition": "Average/maximum yield for very marginally suitable"
+      }
+    },
+    "intended_use": "Historical country-level crop suitability and attainable production/yield context; exploratory screening only.",
+    "limitations": [
+      "Country-level GAEZ summary under the recorded climate, land-cover, exclusion, AEZ, water and management settings; not a farm-level observation, field soil test, local forecast, or planting-date-specific recommendation.",
+      "Suitability classes remain separate; no composite suitability score is derived.",
+      "Does not describe observed farm yields, farm inputs, plot soil, individual farmer outcomes or future weather."
+    ],
+    "source_file": "C:\\Users\\Sarvesh Singh\\Downloads\\morpheus\\morpheus\\crop_project1\\crop_project\\data\\raw\\gaez\\gaez_crop_summary_india_historical.csv",
+    "source_sha256": "baeaab39af9c46bd1a24e17de745e2b59a3348ed35078fafd26499f98ac8ed03",
+    "documentation_file": "C:\\Users\\Sarvesh Singh\\Downloads\\morpheus\\morpheus\\crop_project1\\crop_project\\data\\raw\\gaez\\gaezv5_cropsummarydata_readme.xlsx"
+  }
+}

@@ -1,0 +1,523 @@
+<span id="ContentPlaceHolder1_lblHeaderDetails">Report Name : Area & Production Report <br/>Current Date : 29/10/2026<br/>Crop Category : FRUITS<br/>Crop Name : APPLE<br/><br/></span><div>
+	<table cellspacing="0" rules="all" ItemStyle-CssClass="row2" AlternatingItemStyle-CssClass="row1" ObjectDataSourceID="ObjectDataSourcegvEntryDetail11_state" border="1" id="ContentPlaceHolder1_GridViewproductionDetail_state" style="width:90%;border-collapse:collapse;">
+		<tr class="gridheader">
+			<th class="gridheader" align="center" valign="middle" scope="col" style="border-color:Black;border-width:1px;border-style:Solid;width:5%;">S.No.</th><th class="gridheader" align="left" valign="middle" scope="col" style="border-color:Black;border-width:1px;border-style:Solid;width:10%;">Year</th><th class="gridheader" align="left" valign="middle" scope="col" style="border-color:Black;border-width:1px;border-style:Solid;width:15%;">State</th><th class="gridheader" align="left" valign="middle" scope="col" style="border-color:Black;border-width:1px;border-style:Solid;width:10%;">Area<br/>('000'HA.)</th><th class="gridheader" align="left" valign="middle" scope="col" style="border-color:Black;border-width:1px;border-style:Solid;width:10%;">Percentage Of Total Area</th><th class="gridheader" align="left" valign="middle" scope="col" style="border-color:Black;border-width:1px;border-style:Solid;width:10%;">Production<br/>('000'MT.)</th><th class="gridheader" align="left" valign="middle" scope="col" style="border-color:Black;border-width:1px;border-style:Solid;width:10%;">Percentage Of Total Production</th><th class="gridheader" align="left" valign="middle" scope="col" style="border-color:Black;border-width:1px;border-style:Solid;width:10%;">Productivity</th>
+		</tr><tr>
+			<td align="center" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                1
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblYears_0">2008-2009</span>
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblState_0">Arunachal Pradesh</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALAreas_0">10.800</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotArea_0">0.761</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALARRIVALQTYs_0">9.800</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotProduction_0">0.094</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblProductivitys_0">0.907</span>
+                                                                            </td>
+		</tr><tr>
+			<td align="center" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                2
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblYears_1">2009-2010</span>
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblState_1">Arunachal Pradesh</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALAreas_1">12.800</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotArea_1">0.902</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALARRIVALQTYs_1">10.000</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotProduction_1">0.095</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblProductivitys_1">0.781</span>
+                                                                            </td>
+		</tr><tr>
+			<td align="center" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                3
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblYears_2">2011-2012</span>
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblState_2">Arunachal Pradesh</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALAreas_2">13.900</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotArea_2">0.979</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALARRIVALQTYs_2">30.500</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotProduction_2">0.291</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblProductivitys_2">2.194</span>
+                                                                            </td>
+		</tr><tr>
+			<td align="center" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                4
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblYears_3">2006-2007</span>
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblState_3">Arunachal Pradesh</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALAreas_3">9.800</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotArea_3">0.690</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALARRIVALQTYs_3">9.800</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotProduction_3">0.094</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblProductivitys_3">1.000</span>
+                                                                            </td>
+		</tr><tr>
+			<td align="center" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                5
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblYears_4">2010-2011</span>
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblState_4">Arunachal Pradesh</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALAreas_4">12.800</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotArea_4">0.902</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALARRIVALQTYs_4">10.000</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotProduction_4">0.095</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblProductivitys_4">0.781</span>
+                                                                            </td>
+		</tr><tr>
+			<td align="center" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                6
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblYears_5">2006-2007</span>
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblState_5">Himachal Pradesh</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALAreas_5">91.800</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotArea_5">6.465</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALARRIVALQTYs_5">268.400</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotProduction_5">2.561</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblProductivitys_5">2.924</span>
+                                                                            </td>
+		</tr><tr>
+			<td align="center" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                7
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblYears_6">2008-2009</span>
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblState_6">Himachal Pradesh</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALAreas_6">97.210</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotArea_6">6.847</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALARRIVALQTYs_6">510.160</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotProduction_6">4.868</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblProductivitys_6">5.248</span>
+                                                                            </td>
+		</tr><tr>
+			<td align="center" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                8
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblYears_7">2011-2012</span>
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblState_7">Himachal Pradesh</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALAreas_7">103.600</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotArea_7">7.297</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALARRIVALQTYs_7">275.000</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotProduction_7">2.624</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblProductivitys_7">2.654</span>
+                                                                            </td>
+		</tr><tr>
+			<td align="center" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                9
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblYears_8">2009-2010</span>
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblState_8">Himachal Pradesh</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALAreas_8">99.560</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotArea_8">7.012</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALARRIVALQTYs_8">280.110</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotProduction_8">2.673</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblProductivitys_8">2.813</span>
+                                                                            </td>
+		</tr><tr>
+			<td align="center" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                10
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblYears_9">2010-2011</span>
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblState_9">Himachal Pradesh</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALAreas_9">101.500</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotArea_9">7.149</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALARRIVALQTYs_9">892.100</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotProduction_9">8.512</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblProductivitys_9">8.789</span>
+                                                                            </td>
+		</tr><tr>
+			<td align="center" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                11
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblYears_10">2010-2011</span>
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblState_10">Jammu & Kashmir</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALAreas_10">141.700</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotArea_10">9.980</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALARRIVALQTYs_10">1,852.400</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotProduction_10">17.676</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblProductivitys_10">13.073</span>
+                                                                            </td>
+		</tr><tr>
+			<td align="center" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                12
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblYears_11">2011-2012</span>
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblState_11">Jammu & Kashmir</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALAreas_11">170.600</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotArea_11">12.015</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALARRIVALQTYs_11">1,775.000</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotProduction_11">16.937</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblProductivitys_11">10.404</span>
+                                                                            </td>
+		</tr><tr>
+			<td align="center" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                13
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblYears_12">2008-2009</span>
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblState_12">Jammu & Kashmir</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALAreas_12">133.720</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotArea_12">9.418</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALARRIVALQTYs_12">1,332.810</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotProduction_12">12.718</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblProductivitys_12">9.967</span>
+                                                                            </td>
+		</tr><tr>
+			<td align="center" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                14
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblYears_13">2009-2010</span>
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblState_13">Jammu & Kashmir</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALAreas_13">138.100</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotArea_13">9.726</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALARRIVALQTYs_13">1,372.970</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotProduction_13">13.101</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblProductivitys_13">9.942</span>
+                                                                            </td>
+		</tr><tr>
+			<td align="center" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                15
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblYears_14">2006-2007</span>
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblState_14">Jammu & Kashmir</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALAreas_14">119.400</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotArea_14">8.409</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALARRIVALQTYs_14">1,222.200</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotProduction_14">11.662</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblProductivitys_14">10.236</span>
+                                                                            </td>
+		</tr><tr>
+			<td align="center" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                16
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblYears_15">2006-2007</span>
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblState_15">Nagaland</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALAreas_15">0.040</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotArea_15">0.003</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALARRIVALQTYs_15">0.015</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotProduction_15">0.000</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblProductivitys_15">0.375</span>
+                                                                            </td>
+		</tr><tr>
+			<td align="center" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                17
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblYears_16">2010-2011</span>
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblState_16">Nagaland</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALAreas_16">0.000</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotArea_16">0.000</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALARRIVALQTYs_16">0.100</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotProduction_16">0.001</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblProductivitys_16">0.000</span>
+                                                                            </td>
+		</tr><tr>
+			<td align="center" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                18
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblYears_17">2008-2009</span>
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblState_17">Nagaland</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALAreas_17">0.035</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotArea_17">0.002</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALARRIVALQTYs_17">0.050</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotProduction_17">0.000</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblProductivitys_17">1.429</span>
+                                                                            </td>
+		</tr><tr>
+			<td align="center" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                19
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblYears_18">2009-2010</span>
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblState_18">Nagaland</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALAreas_18">0.050</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotArea_18">0.004</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALARRIVALQTYs_18">0.040</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotProduction_18">0.000</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblProductivitys_18">0.800</span>
+                                                                            </td>
+		</tr><tr>
+			<td align="center" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                20
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblYears_19">2009-2010</span>
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblState_19">Sikkim</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALAreas_19">0.030</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotArea_19">0.002</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALARRIVALQTYs_19">0.020</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotProduction_19">0.000</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblProductivitys_19">0.667</span>
+                                                                            </td>
+		</tr><tr>
+			<td align="center" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                21
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblYears_20">2009-2010</span>
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblState_20">Tamil Nadu</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALAreas_20">0.010</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotArea_20">0.001</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALARRIVALQTYs_20">0.100</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotProduction_20">0.001</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblProductivitys_20">10.000</span>
+                                                                            </td>
+		</tr><tr>
+			<td align="center" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                22
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblYears_21">2010-2011</span>
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblState_21">Tamil Nadu</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALAreas_21">0.000</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotArea_21">0.000</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALARRIVALQTYs_21">0.100</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotProduction_21">0.001</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblProductivitys_21">0.000</span>
+                                                                            </td>
+		</tr><tr>
+			<td align="center" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                23
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblYears_22">2011-2012</span>
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblState_22">Tamil Nadu</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALAreas_22">0.000</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotArea_22">0.000</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALARRIVALQTYs_22">0.100</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotProduction_22">0.001</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblProductivitys_22">0.000</span>
+                                                                            </td>
+		</tr><tr>
+			<td align="center" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                24
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblYears_23">2011-2012</span>
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblState_23">Uttrakhand</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALAreas_23">33.700</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotArea_23">2.373</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALARRIVALQTYs_23">122.700</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotProduction_23">1.171</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblProductivitys_23">3.641</span>
+                                                                            </td>
+		</tr><tr>
+			<td align="center" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                25
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblYears_24">2008-2009</span>
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblState_24">Uttrakhand</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALAreas_24">32.700</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotArea_24">2.303</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALARRIVALQTYs_24">132.300</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotProduction_24">1.262</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblProductivitys_24">4.046</span>
+                                                                            </td>
+		</tr><tr>
+			<td align="center" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                26
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblYears_25">2009-2010</span>
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblState_25">Uttrakhand</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALAreas_25">32.390</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotArea_25">2.281</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALARRIVALQTYs_25">113.990</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotProduction_25">1.088</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblProductivitys_25">3.519</span>
+                                                                            </td>
+		</tr><tr>
+			<td align="center" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                27
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblYears_26">2010-2011</span>
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblState_26">Uttrakhand</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALAreas_26">33.000</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotArea_26">2.324</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALARRIVALQTYs_26">135.900</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotProduction_26">1.297</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblProductivitys_26">4.118</span>
+                                                                            </td>
+		</tr><tr>
+			<td align="center" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                28
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblYears_27">2006-2007</span>
+                                                                            </td><td align="left" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblState_27">Uttrakhand</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALAreas_27">30.600</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotArea_27">2.155</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_TOTALARRIVALQTYs_27">123.300</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotProduction_27">1.177</span>
+                                                                            </td><td align="right" style="color:Black;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblProductivitys_27">4.029</span>
+                                                                            </td>
+		</tr><tr class="gridheader1">
+			<td align="center" valign="middle" style="color:White;border-color:Black;border-width:1px;border-style:Solid;">Total</td><td align="right" valign="middle" style="color:White;border-color:Black;border-width:1px;border-style:Solid;">&nbsp;</td><td align="right" valign="middle" style="color:White;border-color:Black;border-width:1px;border-style:Solid;">&nbsp;</td><td align="right" valign="middle" style="color:White;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblTOTALAreas">1,419.845</span>
+                                                                            </td><td align="right" valign="middle" style="color:White;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotAreafooter">100.000</span>
+                                                                            </td><td align="right" valign="middle" style="color:White;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblTOTALARRIVALQTYs">10,479.960</span>
+                                                                            </td><td align="right" valign="middle" style="color:White;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblpotProductionfooter">100.000</span>
+                                                                            </td><td align="right" valign="middle" style="color:White;border-color:Black;border-width:1px;border-style:Solid;">
+                                                                                <span id="ContentPlaceHolder1_GridViewproductionDetail_state_lblProductivityst">7.381</span>
+                                                                            </td>
+		</tr>
+	</table>
+</div>
